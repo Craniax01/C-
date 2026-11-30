@@ -3,7 +3,7 @@ namespace PersonalDetails
     public class MotivationalQuote
     {
         
-        private readonly string quote;
+        private readonly string quote;  /*readonly is runtime an const is compile time*/
 
         public MotivationalQuote(string quote)
         {
