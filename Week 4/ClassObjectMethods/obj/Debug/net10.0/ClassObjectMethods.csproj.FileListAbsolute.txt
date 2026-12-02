@@ -1,0 +1,15 @@
+D:\C#\Week 4\ClassObjectMethods\bin\Debug\net10.0\ClassObjectMethods.exe
+D:\C#\Week 4\ClassObjectMethods\bin\Debug\net10.0\ClassObjectMethods.deps.json
+D:\C#\Week 4\ClassObjectMethods\bin\Debug\net10.0\ClassObjectMethods.runtimeconfig.json
+D:\C#\Week 4\ClassObjectMethods\bin\Debug\net10.0\ClassObjectMethods.dll
+D:\C#\Week 4\ClassObjectMethods\bin\Debug\net10.0\ClassObjectMethods.pdb
+D:\C#\Week 4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\Week 4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.AssemblyInfoInputs.cache
+D:\C#\Week 4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.AssemblyInfo.cs
+D:\C#\Week 4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.csproj.CoreCompileInputs.cache
+D:\C#\Week 4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.sourcelink.json
+D:\C#\Week 4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.dll
+D:\C#\Week 4\ClassObjectMethods\obj\Debug\net10.0\refint\ClassObjectMethods.dll
+D:\C#\Week 4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.pdb
+D:\C#\Week 4\ClassObjectMethods\obj\Debug\net10.0\ClassObjectMethods.genruntimeconfig.cache
+D:\C#\Week 4\ClassObjectMethods\obj\Debug\net10.0\ref\ClassObjectMethods.dll
