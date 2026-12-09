@@ -1,0 +1,15 @@
+D:\C#\Week 5\OOPPrinciples\bin\Debug\net10.0\OOPPrinciples.exe
+D:\C#\Week 5\OOPPrinciples\bin\Debug\net10.0\OOPPrinciples.deps.json
+D:\C#\Week 5\OOPPrinciples\bin\Debug\net10.0\OOPPrinciples.runtimeconfig.json
+D:\C#\Week 5\OOPPrinciples\bin\Debug\net10.0\OOPPrinciples.dll
+D:\C#\Week 5\OOPPrinciples\bin\Debug\net10.0\OOPPrinciples.pdb
+D:\C#\Week 5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\Week 5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.AssemblyInfoInputs.cache
+D:\C#\Week 5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.AssemblyInfo.cs
+D:\C#\Week 5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.csproj.CoreCompileInputs.cache
+D:\C#\Week 5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.sourcelink.json
+D:\C#\Week 5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.dll
+D:\C#\Week 5\OOPPrinciples\obj\Debug\net10.0\refint\OOPPrinciples.dll
+D:\C#\Week 5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.pdb
+D:\C#\Week 5\OOPPrinciples\obj\Debug\net10.0\OOPPrinciples.genruntimeconfig.cache
+D:\C#\Week 5\OOPPrinciples\obj\Debug\net10.0\ref\OOPPrinciples.dll
