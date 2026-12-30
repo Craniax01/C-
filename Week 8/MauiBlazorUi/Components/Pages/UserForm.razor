@@ -1,0 +1,33 @@
+@page "/userform"
+
+<h1>User Input Form</h1>
+
+<div class="card p-3 mb-3" style="max-width: 480px;">
+    <div class="mb-2">
+        <label class="form-label">Full name</label>
+        <input type="text" class="form-control" @bind="fullName" />
+    </div>
+
+    <div class="mb-2">
+        <label class="form-label">Email</label>
+        <input type="email" class="form-control" @bind="email" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Favourite programming language</label>
+        <input type="text" class="form-control" @bind="favouriteLanguage" />
+    </div>
+</div>
+
+<div class="card p-3" style="max-width: 480px; border: 2px solid #512BD4;">
+    <h3>Live preview</h3>
+    <p><strong>Full name:</strong> @fullName</p>
+    <p><strong>Email:</strong> @email</p>
+    <p><strong>Favourite language:</strong> @favouriteLanguage</p>
+</div>
+
+@code {
+    private string fullName = "";
+    private string email = "";
+    private string favouriteLanguage = "";
+}

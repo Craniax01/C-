@@ -1,0 +1,16 @@
+<div class="card mb-3 p-3" style="border: 2px solid #512BD4; border-radius: 8px; max-width: 480px;">
+    <h3>@Name</h3>
+    <p><strong>Ingredients:</strong> @Ingredients</p>
+    <p><strong>Price:</strong> $@Price.ToString("0.00")</p>
+</div>
+
+@code {
+    [Parameter]
+    public string? Name { get; set; }
+
+    [Parameter]
+    public string? Ingredients { get; set; }
+
+    [Parameter]
+    public double Price { get; set; }
+}

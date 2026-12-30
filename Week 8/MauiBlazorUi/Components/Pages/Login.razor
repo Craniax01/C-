@@ -1,0 +1,47 @@
+@page "/login"
+@layout LoginLayout
+
+<h1 class="mb-3">Login</h1>
+
+<div class="mb-2">
+    <label class="form-label">Username</label>
+    <input type="text" class="form-control" @bind="username" />
+</div>
+
+<div class="mb-3">
+    <label class="form-label">Password</label>
+    <input type="password" class="form-control" @bind="password" />
+</div>
+
+<button class="btn btn-primary" @onclick="CheckLogin">Login</button>
+
+@if (!string.IsNullOrEmpty(message))
+{
+    <p class="mt-3 @(isLoggedIn ? "text-success" : "text-danger")">@message</p>
+}
+
+@code {
+    private string username = "";
+    private string password = "";
+    private string message = "";
+    private bool isLoggedIn = false;
+
+    private string validUsername = "admin";
+    private string validPassword = "password123";
+
+    private void CheckLogin()
+    {
+        message = "";
+
+        if (username == validUsername && password == validPassword)
+        {
+            isLoggedIn = true;
+            message += "Login successful. Welcome, " + validUsername + "!";
+        }
+        else
+        {
+            isLoggedIn = false;
+            message += "Login failed: invalid username or password.";
+        }
+    }
+}
